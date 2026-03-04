@@ -152,7 +152,8 @@ export default function Profile() {
         </button>
 
         {/* HEADER */}
-        <div className="bg-gradient-to-r from-emerald-500 to-teal-600 text-white rounded-3xl p-10 shadow-lg shadow-emerald-200/50 flex justify-between items-center relative overflow-hidden">
+        <div className="bg-gradient-to-r from-emerald-500 to-teal-600 text-white rounded-3xl p-6 sm:p-10 shadow-lg shadow-emerald-200/50 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 sm:gap-0 relative overflow-hidden">
+
           {/* Subtle Background Pattern */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-20 -mt-20"></div>
           <div className="absolute bottom-0 left-20 w-32 h-32 bg-teal-300/20 rounded-full blur-2xl"></div>
@@ -178,7 +179,7 @@ export default function Profile() {
               logout();
               navigate("/");
             }}
-            className="relative z-10 bg-white/10 hover:bg-white text-white hover:text-red-500 border border-white/20 px-6 py-2.5 rounded-xl font-semibold transition-all duration-300 hover:shadow-lg backdrop-blur-sm"
+            className="relative z-10 bg-red-500/10 hover:bg-white font-bold text-black hover:text-red-500 border border-red/20 px-6 py-2.5 rounded-xl font-semibold transition-all duration-300 hover:shadow-lg backdrop-blur-sm"
           >
             Logout
           </button>
