@@ -5,6 +5,7 @@
 body {
   background-color: #f8fafc; /* light gray */
   color: #020617;
+  @apply pb-24 lg:pb-0; /* Prevent mobile bottom nav from hiding content */
 }
 
 @keyframes fadeInUp {

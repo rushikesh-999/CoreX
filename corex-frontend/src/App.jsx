@@ -14,6 +14,7 @@ import Activity from "./pages/Activity";
 import Profile from "./pages/Profile";
 import Welcome from "./pages/Welcome";
 import AIPlanner from "./pages/AIPlanner"; // RENAME: Recipes -> AIPlanner
+import BottomNav from "./components/BottomNav";
 import Achievements from "./pages/Achievements";
 import AICoach from "./components/AICoach";
 import AchievementNotifier from "./components/AchievementNotifier";
@@ -78,6 +79,7 @@ function App() {
           {/* Render global components inside the router */}
           <AICoach />
           <AchievementNotifier />
+          <BottomNav />
         </BrowserRouter>
       </AuthProvider>
     </ThemeProvider>

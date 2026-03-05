@@ -228,23 +228,31 @@ export default function Food() {
                         placeholder="e.g. Avocado Toast"
                         value={foodName}
                         onChange={(e) => setFoodName(e.target.value)}
-                        className="w-full border-2 border-gray-100 dark:border-slate-700 rounded-xl pl-4 pr-14 py-3.5 bg-gray-50 dark:bg-slate-800 focus:bg-white dark:focus:bg-slate-900 focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-500 transition-all outline-none font-medium text-gray-700 dark:text-gray-200 placeholder:font-normal"
+                        className="w-full border-2 border-gray-100 dark:border-slate-700 rounded-xl pl-4 py-3.5 bg-gray-50 dark:bg-slate-800 focus:bg-white dark:focus:bg-slate-900 focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-500 transition-all outline-none font-medium text-gray-700 dark:text-gray-200 placeholder:font-normal"
                       />
-                      {/* ✨ AI MAGIC BUTTON */}
+                    </div>
+
+                    {/* ✨ AI MAGIC BUTTON (Moved Below) */}
+                    <div className="mt-3 flex items-center gap-3">
                       <button
                         onClick={handleAIEstimate}
                         disabled={isEstimating || !foodName.trim()}
-                        className="absolute right-2 top-1/2 -translate-y-1/2 bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white p-2 rounded-lg hover:shadow-lg hover:shadow-fuchsia-500/30 transition-all disabled:opacity-50 disabled:grayscale disabled:cursor-not-allowed group"
-                        title="Estimate Calories with AI"
+                        className="flex items-center gap-2 text-sm font-semibold bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white px-4 py-2 rounded-xl hover:shadow-lg hover:shadow-fuchsia-500/30 transition-all disabled:opacity-50 disabled:grayscale disabled:cursor-not-allowed group w-fit"
                       >
                         {isEstimating ? (
-                          <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                          <>
+                            <svg className="animate-spin h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                            Estimating...
+                          </>
                         ) : (
-                          <span className="group-hover:scale-110 transition-transform block">✨</span>
+                          <>
+                            <span className="group-hover:scale-110 transition-transform block">✨</span>
+                            click for estimate Calories with AI
+                          </>
                         )}
                       </button>
+                      {isEstimating && <p className="text-xs text-fuchsia-500 font-medium animate-pulse">Checking Database...</p>}
                     </div>
-                    {isEstimating && <p className="text-xs text-fuchsia-500 font-medium mt-2 ml-1 animate-pulse">Checking database...</p>}
                   </div>
 
                   <div>
