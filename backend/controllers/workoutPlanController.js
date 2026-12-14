@@ -76,7 +76,7 @@ exports.generateWeeklyPlan = async (req, res) => {
         console.log("Generating 7-Day AI Workout Plan...");
 
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-3.5-flash-lite',
             contents: userPrompt,
             config: {
                 systemInstruction: systemPrompt,

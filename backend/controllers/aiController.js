@@ -53,7 +53,7 @@ exports.chatWithAI = async (req, res) => {
         console.log("Calling Gemini API...");
         // Call the Gemini API
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-3.5-flash-lite',
             contents: prompt,
             config: {
                 systemInstruction: systemPrompt,
@@ -91,7 +91,7 @@ exports.estimateCalories = async (req, res) => {
         `;
 
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-3.5-flash-lite',
             contents: foodName,
             config: {
                 systemInstruction: systemPrompt,
@@ -141,7 +141,7 @@ exports.generateWorkout = async (req, res) => {
         `;
 
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-3.5-flash-lite',
             contents: prompt,
             config: {
                 systemInstruction: systemPrompt,
@@ -189,7 +189,7 @@ exports.generatePersona = async (req, res) => {
         `;
 
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-3.5-flash-lite',
             contents: promptText,
             config: {
                 systemInstruction: systemPrompt,
